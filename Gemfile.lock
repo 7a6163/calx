@@ -10,15 +10,15 @@ GEM
     ast (2.4.3)
     drb (2.2.3)
     erb (6.0.7)
-    fast_xlsx (1.2.1)
+    fast_xlsx (1.3.0)
       rb_sys (~> 0.9.130)
-    fast_xlsx (1.2.1-aarch64-linux)
-    fast_xlsx (1.2.1-aarch64-linux-musl)
-    fast_xlsx (1.2.1-arm-linux-musl)
-    fast_xlsx (1.2.1-arm64-darwin)
-    fast_xlsx (1.2.1-x86_64-darwin)
-    fast_xlsx (1.2.1-x86_64-linux)
-    fast_xlsx (1.2.1-x86_64-linux-musl)
+    fast_xlsx (1.3.0-aarch64-linux)
+    fast_xlsx (1.3.0-aarch64-linux-musl)
+    fast_xlsx (1.3.0-arm-linux-musl)
+    fast_xlsx (1.3.0-arm64-darwin)
+    fast_xlsx (1.3.0-x86_64-darwin)
+    fast_xlsx (1.3.0-x86_64-linux)
+    fast_xlsx (1.3.0-x86_64-linux-musl)
     io-console (0.9.5)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -101,7 +101,7 @@ PLATFORMS
 
 DEPENDENCIES
   calx!
-  fast_xlsx (~> 1.2)
+  fast_xlsx (~> 1.3)
   irb
   minitest (~> 6.1)
   rake (~> 13.0)
@@ -114,14 +114,14 @@ CHECKSUMS
   calx (0.1.0)
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
-  fast_xlsx (1.2.1) sha256=a105346d1c2d71110d518d7ab6b41661cb567a203d836e630dfc768ce8e3018f
-  fast_xlsx (1.2.1-aarch64-linux) sha256=f0ece9e8006c727cfe7fe70a361b25b15c34b2996c9f88c21bf5ef5bce7740a8
-  fast_xlsx (1.2.1-aarch64-linux-musl) sha256=154167249e7b909fd553ace7c3b49ce55191c6c2cf5b15e642e3de63676f65c4
-  fast_xlsx (1.2.1-arm-linux-musl) sha256=d359909f5d9142594e0276cfe15e122019921aa4bfa8a3db92bb0207819ee011
-  fast_xlsx (1.2.1-arm64-darwin) sha256=d5119a88ef193928b8f13139af7fe66b7985c1e9e519b54f95bc7011982d1e62
-  fast_xlsx (1.2.1-x86_64-darwin) sha256=bc61c0a52011e04d80208486062890117e2af96ce68757fceafd3d1454b2d03e
-  fast_xlsx (1.2.1-x86_64-linux) sha256=ecc7a2b97aff23f8fcaf9bdd0096967fa83551ce03f63216112605f526e05cbe
-  fast_xlsx (1.2.1-x86_64-linux-musl) sha256=4bf3cf92b86330afa212ae3bf39e3af68497300531d018b11d18257328eae79e
+  fast_xlsx (1.3.0) sha256=7452344a21bbb324139a9cc4304e24fcebdb8b3c8a4835dc67ab458f7eb25911
+  fast_xlsx (1.3.0-aarch64-linux) sha256=9732e09d6f3f3eca6500d62471b47930e46d83438e586014190ccb46b999ddce
+  fast_xlsx (1.3.0-aarch64-linux-musl) sha256=c8577b2d0dabf19bef7f0dc8c8297d16fa9b5a50a04b72bbffcfc72bec232c09
+  fast_xlsx (1.3.0-arm-linux-musl) sha256=53757e1801ccdf7f7c81ee8b7168bbe4d283e3d69a9b70b1d188112b9ffb8253
+  fast_xlsx (1.3.0-arm64-darwin) sha256=eac70f73b982019a0370fddcf072e2c496d8ec1d73a9e7634a95a70c7a882fed
+  fast_xlsx (1.3.0-x86_64-darwin) sha256=3a316f7363e4a5e82d3baee03bd628d6d3b2611f8a87b26b968c74e348c7117a
+  fast_xlsx (1.3.0-x86_64-linux) sha256=d34dc4d0f0f13fd66284fa121783ce16e915f4a0d879b8ef230a73cbc2cde204
+  fast_xlsx (1.3.0-x86_64-linux-musl) sha256=1552edb9153aaa59ead9e219d1a36307e4466f21a29ce0ec1bd69f31a95d6662
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
